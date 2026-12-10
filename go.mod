@@ -1,8 +1,6 @@
 module github.com/skip-mev/connect/v2
 
-go 1.23.1
-
-toolchain go1.23.2
+go 1.25
 
 require (
 	cosmossdk.io/api v0.7.6
@@ -28,7 +26,7 @@ require (
 	github.com/golangci/golangci-lint v1.62.2
 	github.com/gorilla/websocket v1.5.3
 	github.com/grpc-ecosystem/grpc-gateway v1.16.0
-	github.com/klauspost/compress v1.17.11
+	github.com/klauspost/compress v1.20.5
 	github.com/mitchellh/mapstructure v1.5.0
 	github.com/prometheus/client_golang v1.20.5
 	github.com/skip-mev/chaintestutil v0.0.0-20240514161515-056d7ba45610
