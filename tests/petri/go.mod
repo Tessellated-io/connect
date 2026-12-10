@@ -1,8 +1,6 @@
 module github.com/skip-mev/connect/v2/tests/petri
 
-go 1.23.1
-
-toolchain go1.23.2
+go 1.25
 
 require (
 	github.com/cosmos/cosmos-sdk v0.50.11
@@ -142,7 +140,7 @@ require (
 	github.com/inconshreveable/mousetrap v1.1.0 // indirect
 	github.com/jmespath/go-jmespath v0.4.0 // indirect
 	github.com/jmhodges/levigo v1.0.0 // indirect
-	github.com/klauspost/compress v1.17.11 // indirect
+	github.com/klauspost/compress v1.20.5 // indirect
 	github.com/klauspost/cpuid/v2 v2.0.9 // indirect
 	github.com/kr/pretty v0.3.1 // indirect
 	github.com/kr/text v0.2.0 // indirect
